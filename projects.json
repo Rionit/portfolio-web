@@ -126,5 +126,17 @@
       { "label": "play", "url": "https://rionit.itch.io/keep-connecting" },
       { "label": "repository", "url": "http://github.com/Rionit/MSI-GameJam-2026/" }
     ]
+  },
+  {
+    "title": "Kākāpō",
+    "description": "A game made in a 48h GDS GameJam about helping an endangered parrot find its mate.",
+    "categories": ["games"],
+    "priority": 2,
+    "thumbnail": "images/kakapo.jpg",
+    "gif": "images/kakapo.gif",
+    "links": [
+      { "label": "play", "url": "https://rionit.itch.io/kakapo" },
+      { "label": "repository", "url": "http://github.com/Rionit/GDS-Jam-2026/" }
+    ]
   }
 ]
